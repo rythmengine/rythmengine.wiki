@@ -7,15 +7,15 @@
 <tr>
   <td>import</td>
   <td>
-    #{import 'abc.b.c, x.y.z foo.bar' /}  
-    #{import}  
-    abc.b.c  
-    x.y.z, foo.bar  
-    static bar.foo.*  
-    #{/import}
+#{import 'abc.b.c, x.y.z foo.bar' /}<br/>
+#{import}<br/>
+abc.b.c<br/>
+x.y.z, foo.bar<br/>
+static bar.foo.*<br/>
+#{/import}
 </td>
-  <td>@import ab.c.d, x.y.z foo.bar;
-@import a.b.c, x.y.z\n ...  
+<td>@import ab.c.d, x.y.z foo.bar;<br/>
+@import a.b.c, x.y.z\n ...<br/>
 @import static x.y.z.*\n</td>
 </tr>
 <tr>
