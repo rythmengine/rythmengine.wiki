@@ -5,7 +5,7 @@
   <th>Rythm</th>
 </tr>
 <tr>
-  <td>import</td>
+  <td>Imports</td>
   <td>
 #{import 'abc.b.c, x.y.z foo.bar' /}<br/>
 #{import}<br/>
