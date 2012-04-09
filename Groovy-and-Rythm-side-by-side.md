@@ -58,7 +58,7 @@ ${"foo" + bar}<br/>
 </tr>
 <tr>
 <td>Code line</td>
-<td>N/A</td>
+<td>%{def s = ...}%</td>
 <td>@{String s = ...;}</td>
 </tr>
 <tr>
@@ -87,4 +87,13 @@ ${"foo" + bar}<br/>
 <td>#{myTag defVal, var1: val1, .../}</td>
 <td>@myTag(defVal, var1: val1, var2: val2 ...)</td>
 </tr>
+
+<tr>
+<td>Calling Tag with body</td>
+<td>#{myTag defVal ...}<br/>
+tag body...<br/>
+#{/myTag}
+<td>@myTag(defVal ...) {<br/>
+tag body ...<br/>
+}
 </table>
