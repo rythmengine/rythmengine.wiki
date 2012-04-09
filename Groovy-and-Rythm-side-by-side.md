@@ -28,11 +28,61 @@ ${"foo" + bar}<br/>
 @("foo" + bar)<br/>
 </td>
 </tr>
+
 <tr>
 <td>Get</td>
 <td>#{get 'name'}</td>
 <td>@get("name")</td>
 </tr>
+<tr>
+
+<tr>
+<td>Set</td>
+<td>#{set name:val}</td>
+<td>@set(name:val)</td>
+</tr>
+<tr>
+
+<tr>
+<td>Render section</td>
+<td>#{get 'paragraph'}</td>
+<td>@renderSection("paragraph")</td>
+</tr>
+<tr>
+
+<tr>
+<td>Create section</td>
+<td>#{set 'paragraph'}<br/>
+some content<br/>
+#{/set}
+</td>
+<td>@section("paragraph") {<br/>
+some content<br/>
+}
+</td>
+</tr>
+
+<tr>
+<td>If/ElseIf</td>
+<td>#{if some-condition}<br/>
+do this<br/>
+#{/if}
+#{elseif some-other-condition}<br/>
+do that<br/>
+#{/elseif}
+#{else}<br/>
+do nothing<br/>
+#{/else}
+</td>
+<td>
+@if(some-condition){<br/>
+do this<br/>
+} else if (some-other-condition) {<br/>
+do that<br/>
+} else {<br/>
+do nothing<br/>
+}
+
 <tr>
 <td>Loop</td>
 <td>#{list items, as: 's'}
