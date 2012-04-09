@@ -92,6 +92,6 @@ ${"foo" + bar}<br/>
 <tr>
 <td>Calling Tags</td>
 <td>#{myTag defVal, var1: val1, .../}</td>
-<td>@{myTag defVal, var1: val1, var2: val2 .../}</td>
+<td>@myTag(defVal, var1: val1, var2: val2 ...)</td>
 </tr>
 </table>
