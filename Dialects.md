@@ -27,12 +27,12 @@ static bar.foo.*<br/>
 <tr>
 <td>Expression</td>
 <td>
-    ${a.b.c()}  
-    ${"foo" + bar}
+${a.b.c()}<br/>
+${"foo" + bar}<br/>
 </td>
 <td>
-    @a.b.c()  
-    @("foo" + bar)
+@a.b.c()<br/>
+@("foo" + bar)<br/>
 </td>
 </tr>
 <tr>
