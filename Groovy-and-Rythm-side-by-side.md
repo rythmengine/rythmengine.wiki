@@ -6,21 +6,14 @@
 </tr>
 <tr>
   <td>Imports</td>
-  <td>
-#{import 'abc.b.c, x.y.z foo.bar' /}<br/>
-#{import}<br/>
-abc.b.c<br/>
-x.y.z, foo.bar<br/>
-static bar.foo.*<br/>
-#{/import}
-</td>
+  <td>N/A</td>
 <td>@import ab.c.d, x.y.z foo.bar;<br/>
 @import a.b.c, x.y.z\n ...<br/>
 @import static x.y.z.*\n</td>
 </tr>
 <tr>
 <td>Declare args</td>
-<td>    #{args 'String a, boolean b'/}</td>
+<td>N/A</td>
 <td>@args String a, boolean b(;|\n)</td>
 </tr>
 
@@ -38,16 +31,16 @@ ${"foo" + bar}<br/>
 <tr>
 <td>Get</td>
 <td>#{get 'name'}</td>
-<td>@get name</td>
+<td>@get("name")</td>
 </tr>
 <tr>
 <td>Loop</td>
 <td>#{list items, as: 's'}
 ...
 #{/list}</td>
-<td>@for String s: strings
+<td>@for (String s: strings) {
 ...
-@</td>
+}</td>
 </tr>
 <tr>
 <td>Comments</td>
@@ -66,18 +59,18 @@ ${"foo" + bar}<br/>
 <tr>
 <td>Code line</td>
 <td>N/A</td>
-<td>@String s = ...;</td>
+<td>@{String s = ...;}</td>
 </tr>
 <tr>
 <td>Reverse URL lookup</td>
 <td>@{Application.index()}</td>
-<td>@u_{Application.index()}</td>
+<td>@url(Application.index())</td>
 </tr>
 
 <tr>
 <td>Absolute URL lookup</td>
 <td>@@{Application.index()}</td>
-<td>@u_{Application.index()}</td>
+<td>@fullUrl(Application.index())</td>
 </tr>
 
 
@@ -85,8 +78,8 @@ ${"foo" + bar}<br/>
 <td>i18b</td>
 <td>&{'MSG_ID'}
 &{msgId}</td>
-<td>&{'MSG_ID'}
-&{msgId}</td>
+<td>@msg("MSG_ID")
+@(msgId)</td>
 </tr>
 
 <tr>
