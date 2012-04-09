@@ -66,7 +66,7 @@ some content<br/>
 <td>If/ElseIf</td>
 <td>#{if some-condition}<br/>
 do this<br/>
-#{/if}
+#{/if}<br/>
 #{elseif some-other-condition}<br/>
 do that<br/>
 #{/elseif}<br/>
