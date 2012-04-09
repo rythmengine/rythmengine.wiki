@@ -69,7 +69,7 @@ do this<br/>
 #{/if}
 #{elseif some-other-condition}<br/>
 do that<br/>
-#{/elseif}
+#{/elseif}<br/>
 #{else}<br/>
 do nothing<br/>
 #{/else}
