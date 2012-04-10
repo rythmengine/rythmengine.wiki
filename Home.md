@@ -1,3 +1,3 @@
 Welcome to the Rythm wiki!
 
-[[Dialects]]
+[[Groovy and Rythm side by side]]
