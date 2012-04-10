@@ -11,13 +11,13 @@ Check the [version history](history).
 PlayRythm is yet another template engine plugin for
 Play![image](Framework 1.2x version:
 
-* Static and strong typed pure Java template. Yes it's like Japid and Jamon
-* Razor like syntax
-* Easy to integrate with Play)Framework. There is no special controller
+*. Static and strong typed pure Java template. Yes it's like Japid and Jamon
+*. Razor like syntax
+*. Easy to integrate with Play)Framework. There is no special controller
 needed at all
-* Support layout and tag, as you did in Groovy template
-* Support FastTags and JavaExtensions with constraints
-* Invoke controller action method directly from within your template
+*. Support layout and tag, as you did in Groovy template
+*. Support FastTags and JavaExtensions with constraints
+*. Invoke controller action method directly from within your template
 
 Template Syntax at a glance
 ---------------------------
