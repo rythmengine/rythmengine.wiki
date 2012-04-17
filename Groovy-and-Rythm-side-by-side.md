@@ -125,7 +125,7 @@ do nothing<br/>
 
 
 <tr>
-<td>i18b</td>
+<td>i18n</td>
 <td>&{'MSG_ID'}
 &{msgId}</td>
 <td>@msg("MSG_ID")
