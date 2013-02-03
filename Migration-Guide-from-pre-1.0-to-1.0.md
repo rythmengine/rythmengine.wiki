@@ -31,11 +31,11 @@ Individual items change:
 1. `rythm.root` -> `home.template`
 1. `rythm.preCompiled.root` -> `home.precompiled`
 1. `rythm.tmpDir` -> `home.tmp`
-1. `rythm.enableJavaExtensions` -> `filter.enabled`
+1. `rythm.enableJavaExtensions` -> `feature.filter.enabled`
 1. `rythm.disableBuiltInJavaExtensions` -> `filter.built_in.enabled`
-1. `rythm.enableTypeInference` -> `type_inference.enabled`
-1. `rythm.enableSmartEscape` -> `smart_escape.enabled`
-1. `rythm.enableNaturalTemplate` -> `natural_template.enabled`
+1. `rythm.enableTypeInference` -> `feature.type_inference.enabled`
+1. `rythm.enableSmartEscape` -> `feature.smart_escape.enabled`
+1. `rythm.enableNaturalTemplate` -> `feature.natural_template.enabled`
 1. `rythm.defLang` -> `template.lang.default`
 1. `rythm.noFileWrite` -> `io.write`
 1. `rythm.compactOutput` -> `render.compact`
@@ -48,7 +48,7 @@ Individual items change:
 1. `rythm.cache.prodOnly` -> `cache.prod_only`
 1. `rythm.classLoader.parent` -> `engine.class_loader.parent`
 1. `rythm.implicitRenderArgProvider` -> `render.implicit_arg_provider.impl`
-1. `rythm.classLoader.byteCodeHelper` -> engine.class_loader.byte_code_helper.impl`
+1. `rythm.classLoader.byteCodeHelper` -> `engine.class_loader.bytecode_helper.impl`
 1. `rythm.classLoader.hotswapAgent` -> `engine.class_loader.hotswap_agent.impl`
 1. `rythm.playHost` -> `engine.playframework`
 1. `rythm.resource.loader` -> `resource.loader.impl`
