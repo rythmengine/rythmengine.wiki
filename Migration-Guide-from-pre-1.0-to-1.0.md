@@ -38,7 +38,7 @@ Individual items change:
 1. `rythm.enableNaturalTemplate` -> `feature.natural_template.enabled`
 1. `rythm.defLang` -> `default.template_lang`
 1. `rythm.noFileWrite` -> `io.write.enabled`
-1. `rythm.compactOutput` -> `render.compact`
+1. `rythm.compactOutput` -> `render.compact.enabled`
 1. `rythm.loadPreCompiled` -> `precompiled.enabled`
 1. `rythm.logRenderTime` -> `log.time.render`
 1. `rythm.disableBuildInTemplateLang` -> `built_in.template_lang.enabled` (value inverse)
