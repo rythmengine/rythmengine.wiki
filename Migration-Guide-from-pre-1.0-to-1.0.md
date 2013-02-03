@@ -32,7 +32,7 @@ Individual items change:
 1. `rythm.preCompiled.root` -> `home.precompiled`
 1. `rythm.tmpDir` -> `home.tmp`
 1. `rythm.enableJavaExtensions` -> `feature.filter.enabled`
-1. `rythm.disableBuiltInJavaExtensions` -> `filter.built_in.enabled`
+1. `rythm.disableBuiltInJavaExtensions` -> `built_in.filter.enabled`
 1. `rythm.enableTypeInference` -> `feature.type_inference.enabled`
 1. `rythm.enableSmartEscape` -> `feature.smart_escape.enabled`
 1. `rythm.enableNaturalTemplate` -> `feature.natural_template.enabled`
@@ -41,7 +41,7 @@ Individual items change:
 1. `rythm.compactOutput` -> `render.compact`
 1. `rythm.loadPreCompiled` -> `precompiled.enabled`
 1. `rythm.logRenderTime` -> `log.time.render`
-1. `rythm.disableBuildInTemplateLang` -> `template.lang.built_in.enabled` (value inverse)
+1. `rythm.disableBuildInTemplateLang` -> `built_in.template_lang.enabled` (value inverse)
 1. `rythm.cache.defaultTTL` -> `cache.ttl.default`
 1. `rythm.cache.service` -> `cache.service.impl`
 1. `rythm.cache.durationParser` -> `cache.duration_parser.impl`
