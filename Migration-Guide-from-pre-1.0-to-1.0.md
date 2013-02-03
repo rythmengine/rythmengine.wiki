@@ -1,0 +1,58 @@
+This document what user should change in their program when migrating rythm engine from pre 1.0 (all version before rythm-engine-1.0-b3, or before Feb-2013) to 1.0R
+
+### Terms
+
+1. JavaExtension now called Filter
+
+### API
+
+### Template
+
+All template should be able to use without change.
+
+
+### Configuration changes
+
+Configuration item names are changed a lot 
+
+General rules change:
+
+1. the `rythm.` prefix has be removed from all configuration items. i.e. `rythm.xxx` -> `xxx`
+1. for all items with `enabled` suffix, you can also use `disabled` suffix, the value will be inverted
+
+Individual items change:
+
+1. `rythm.mode` -> `engine.mode`
+1. `rythm.recordJavaSourceOnError` -> `log.source.java`
+1. `rythm.recordTemplateSourceOnError` -> `log.source.template`
+1. `rythm.recordJavaSourceOnRuntimeError` -> `log.source.java`
+1. `rythm.recordTemplateSourceOnRuntimeError` -> `log.source.template`
+1. `rythm.resource.refreshOnRender` -> `resource.refresh`
+1. `rythm.root` -> `home.template`
+1. `rythm.preCompiled.root` -> `home.precompiled`
+1. `rythm.tmpDir` -> `home.tmp`
+1. `rythm.enableJavaExtensions` -> `filter.enabled`
+1. `rythm.disableBuiltInJavaExtensions` -> `filter.built_in.enabled`
+1. `rythm.enableTypeInference` -> `type_inference.enabled`
+1. `rythm.enableSmartEscape` -> `smart_escape.enabled`
+1. `rythm.enableNaturalTemplate` -> `natural_template.enabled`
+1. `rythm.defLang` -> `template.lang.default`
+1. `rythm.noFileWrite` -> `io.write`
+1. `rythm.compactOutput` -> `render.compact`
+1. `rythm.loadPreCompiled` -> `precompiled.enabled`
+1. `rythm.logRenderTime` -> `log.time.render`
+1. `rythm.disableBuildInTemplateLang` -> `template.lang.built_in.enabled` (value inverse)
+1. `rythm.cache.defaultTTL` -> `cache.ttl.default`
+1. `rythm.cache.service` -> `cache.service.impl`
+1. `rythm.cache.durationParser` -> `cache.duration_parser.impl`
+1. `rythm.cache.prodOnly` -> `cache.prod_only`
+1. `rythm.classLoader.parent` -> `engine.class_loader.parent`
+1. `rythm.implicitRenderArgProvider` -> `render.implicit_arg_provider.impl`
+1. `rythm.classLoader.byteCodeHelper` -> engine.class_loader.byte_code_helper.impl`
+1. `rythm.classLoader.hotswapAgent` -> `engine.class_loader.hotswap_agent.impl`
+1. `rythm.playHost` -> `engine.playframework`
+1. `rythm.resource.loader` -> `resource.loader.impl`
+1. `rythm.securityManager` -> `sandbox.security_manager.impl`
+1. `rythm.timeout` -> `sandbox.timeout`
+1. `rythm.pool.size` -> `sandbox.pool.size`
+1. `rythm.restrictedClasses` -> `sandbox.restricted_classes`
