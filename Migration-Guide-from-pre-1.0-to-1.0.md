@@ -36,13 +36,13 @@ Individual items change:
 1. `rythm.enableTypeInference` -> `feature.type_inference.enabled`
 1. `rythm.enableSmartEscape` -> `feature.smart_escape.enabled`
 1. `rythm.enableNaturalTemplate` -> `feature.natural_template.enabled`
-1. `rythm.defLang` -> `template.lang.default`
+1. `rythm.defLang` -> `default.template_lang`
 1. `rythm.noFileWrite` -> `io.write`
 1. `rythm.compactOutput` -> `render.compact`
 1. `rythm.loadPreCompiled` -> `precompiled.enabled`
 1. `rythm.logRenderTime` -> `log.time.render`
 1. `rythm.disableBuildInTemplateLang` -> `built_in.template_lang.enabled` (value inverse)
-1. `rythm.cache.defaultTTL` -> `cache.ttl.default`
+1. `rythm.cache.defaultTTL` -> `default.cache.ttl`
 1. `rythm.cache.service` -> `cache.service.impl`
 1. `rythm.cache.durationParser` -> `cache.duration_parser.impl`
 1. `rythm.cache.prodOnly` -> `cache.prod_only`
