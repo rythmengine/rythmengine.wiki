@@ -52,7 +52,7 @@ Individual items change:
 1. `rythm.classLoader.hotswapAgent` -> `engine.class_loader.hotswap_agent.impl`
 1. `rythm.playHost` -> `engine.playframework`
 1. `rythm.resource.loader` -> `resource.loader.impl`
-1. `rythm.securityManager` -> `sandbox.security_manager.impl`
+1. `rythm.securityManager` -> `sandbox.security_manager`
 1. `rythm.timeout` -> `sandbox.timeout`
 1. `rythm.pool.size` -> `sandbox.pool.size`
 1. `rythm.restrictedClasses` -> `sandbox.restricted_classes`
