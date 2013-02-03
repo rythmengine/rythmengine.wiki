@@ -42,7 +42,7 @@ Individual items change:
 1. `rythm.loadPreCompiled` -> `precompiled.enabled`
 1. `rythm.logRenderTime` -> `log.time.render`
 1. `rythm.disableBuildInTemplateLang` -> `built_in.template_lang.enabled` (value inverse)
-1. `rythm.cache.defaultTTL` -> `default.cache.ttl`
+1. `rythm.cache.defaultTTL` -> `default.cache_ttl`
 1. `rythm.cache.service` -> `cache.service.impl`
 1. `rythm.cache.durationParser` -> `cache.duration_parser.impl`
 1. `rythm.cache.prodOnly` -> `cache.prod_only`
