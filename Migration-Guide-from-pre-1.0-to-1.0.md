@@ -31,13 +31,13 @@ Individual items change:
 1. `rythm.root` -> `home.template`
 1. `rythm.preCompiled.root` -> `home.precompiled`
 1. `rythm.tmpDir` -> `home.tmp`
-1. `rythm.enableJavaExtensions` -> `feature.filter.enabled`
+1. `rythm.enableJavaExtensions` -> `feature.transformer.enabled`
 1. `rythm.disableBuiltInJavaExtensions` -> `built_in.filter.enabled`
 1. `rythm.enableTypeInference` -> `feature.type_inference.enabled`
 1. `rythm.enableSmartEscape` -> `feature.smart_escape.enabled`
 1. `rythm.enableNaturalTemplate` -> `feature.natural_template.enabled`
 1. `rythm.defLang` -> `default.template_lang`
-1. `rythm.noFileWrite` -> `io.write.enabled`
+1. `rythm.noFileWrite` -> `io.write_file.enabled`
 1. `rythm.compactOutput` -> `render.compact.enabled`
 1. `rythm.loadPreCompiled` -> `engine.precompiled.enabled`
 1. `rythm.logRenderTime` -> `log.time.render`
