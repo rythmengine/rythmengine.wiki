@@ -39,7 +39,6 @@ Individual items change:
 1. `rythm.loadPreCompiled` -> `engine.load_precompiled.enabled`
 1. `rythm.playHost` -> `engine.playframework.enabled`
 1. `rythm.pluginVersion` -> `engine.plugin.version`
-1. `rythm.noFileWrite` -> removed
 1. `rythm.enableJavaExtensions` -> `feature.transformer.enabled`
 1. `rythm.enableTypeInference` -> `feature.type_inference.enabled`
 1. `rythm.enableSmartEscape` -> `feature.smart_escape.enabled`
@@ -60,3 +59,8 @@ Individual items change:
 1. `rythm.timeout` -> `sandbox.timeout`
 1. `rythm.pool.size` -> `sandbox.pool.size`
 1. `rythm.restrictedClasses` -> `sandbox.restricted_classes`
+
+Removed configuration:
+
+1. `rythm.logSourceInfoOnRuntimeError`: source code will not be shown at prod mode. And only error relevant source code will be displayed in the error message
+1. `rythm.noFileWrite`: file write is always disabled on prod mode
