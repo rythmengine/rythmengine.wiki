@@ -22,37 +22,40 @@ General rules change:
 
 Individual items change:
 
+1. `rythm.disableBuildInTemplateLang` -> `built_in.template_lang.enabled` (value inverse)
+1. `rythm.disableBuiltInJavaExtensions` -> `built_in.transformer.enabled`
+1. `rythm.cache.service` -> `cache.service.impl`
+1. `cache.enabled` -> `cache.enabled` (not changed)
+1. `rythm.cache.durationParser` -> `cache.duration_parser.impl`
+1. `rythm.cache.prodOnly` -> `cache.prod_only.enabled`
+1. `rythm.compactOutput` -> `codegen.compact.enabled`
+1. `rythm.implicitRenderArgProvider` -> `codegen.implicit_arg_provider.impl`
+1. `rythm.defLang` -> `default.template_lang.impl`
+1. `rythm.cache.defaultTTL` -> `default.cache_ttl`
 1. `rythm.mode` -> `engine.mode`
-1. `rythm.recordJavaSourceOnError` -> `log.source.java`
-1. `rythm.recordTemplateSourceOnError` -> `log.source.template`
-1. `rythm.recordJavaSourceOnRuntimeError` -> `log.source.java`
-1. `rythm.recordTemplateSourceOnRuntimeError` -> `log.source.template`
-1. `rythm.resource.refreshOnRender` -> `resource.refresh`
-1. `rythm.root` -> `home.template`
-1. `rythm.preCompiled.root` -> `home.precompiled`
-1. `rythm.tmpDir` -> `home.tmp`
+1. `rythm.classLoader.parent` -> `engine.class_loader.parent.impl`
+1. `rythm.classLoader.byteCodeHelper` -> `engine.class_loader.bytecode_helper.impl`
+1. `rythm.classLoader.hotswapAgent` -> `engine.class_loader.hotswap_agent.impl`
+1. `rythm.loadPreCompiled` -> `engine.load_precompiled.enabled`
+1. `rythm.playHost` -> `engine.playframework.enabled`
+1. `rythm.noFileWrite` -> removed
 1. `rythm.enableJavaExtensions` -> `feature.transformer.enabled`
-1. `rythm.disableBuiltInJavaExtensions` -> `built_in.filter.enabled`
 1. `rythm.enableTypeInference` -> `feature.type_inference.enabled`
 1. `rythm.enableSmartEscape` -> `feature.smart_escape.enabled`
 1. `rythm.enableNaturalTemplate` -> `feature.natural_template.enabled`
-1. `rythm.defLang` -> `default.template_lang`
-1. `rythm.noFileWrite` -> `io.write_file.enabled`
-1. `rythm.compactOutput` -> `render.compact.enabled`
-1. `rythm.loadPreCompiled` -> `engine.precompiled.enabled`
+1. `rythm.root` -> `home.template`
+1. `rythm.tmpDir` -> `home.tmp`
+1. `rythm.preCompiled.root` -> `home.precompiled`
+1. `rythm.logger.enabled` -> `log.enabled`
+1. new configuration item -> `log.factory.impl`
+1. `rythm.recordJavaSourceOnError` -> `log.source.java.enabled`
+1. `rythm.recordTemplateSourceOnError` -> `log.source.template.enabled`
+1. `rythm.recordJavaSourceOnRuntimeError` -> `log.source.java.enabled`
+1. `rythm.recordTemplateSourceOnRuntimeError` -> `log.source.template.enabled`
+1. `rythm.resource.refreshOnRender` -> `resource.refresh`
 1. `rythm.logRenderTime` -> `log.time.render`
-1. `rythm.disableBuildInTemplateLang` -> `built_in.template_lang.enabled` (value inverse)
-1. `rythm.cache.defaultTTL` -> `default.cache_ttl`
-1. `rythm.cache.service` -> `cache.service.impl`
-1. `rythm.cache.durationParser` -> `cache.duration_parser.impl`
-1. `rythm.cache.prodOnly` -> `cache.prod_only`
-1. `rythm.classLoader.parent` -> `engine.class_loader.parent`
-1. `rythm.implicitRenderArgProvider` -> `render.implicit_arg_provider.impl`
-1. `rythm.classLoader.byteCodeHelper` -> `engine.class_loader.bytecode_helper.impl`
-1. `rythm.classLoader.hotswapAgent` -> `engine.class_loader.hotswap_agent.impl`
-1. `rythm.playHost` -> `engine.playframework`
 1. `rythm.resource.loader` -> `resource.loader.impl`
-1. `rythm.securityManager` -> `sandbox.security_manager`
+1. `rythm.securityManager` -> `sandbox.security_manager.impl`
 1. `rythm.timeout` -> `sandbox.timeout`
 1. `rythm.pool.size` -> `sandbox.pool.size`
 1. `rythm.restrictedClasses` -> `sandbox.restricted_classes`
