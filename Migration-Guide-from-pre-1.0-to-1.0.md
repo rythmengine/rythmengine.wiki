@@ -38,6 +38,7 @@ Individual items change:
 1. `rythm.classLoader.hotswapAgent` -> `engine.class_loader.hotswap_agent.impl`
 1. `rythm.loadPreCompiled` -> `engine.load_precompiled.enabled`
 1. `rythm.playHost` -> `engine.playframework.enabled`
+1. `rythm.noFileWrite` -> `engine.file_write.enabled` (value inversed)
 1. `rythm.pluginVersion` -> `engine.plugin.version`
 1. `rythm.enableJavaExtensions` -> `feature.transformer.enabled`
 1. `rythm.enableTypeInference` -> `feature.type_inference.enabled`
@@ -63,4 +64,3 @@ Individual items change:
 Removed configuration:
 
 1. `rythm.logSourceInfoOnRuntimeError`: source code will not be shown at prod mode. And only error relevant source code will be displayed in the error message
-1. `rythm.noFileWrite`: file write is always disabled on prod mode
