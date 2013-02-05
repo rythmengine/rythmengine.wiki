@@ -52,8 +52,8 @@ Individual items change:
 1. `rythm.recordTemplateSourceOnError` -> `log.source.template.enabled`
 1. `rythm.recordJavaSourceOnRuntimeError` -> `log.source.java.enabled`
 1. `rythm.recordTemplateSourceOnRuntimeError` -> `log.source.template.enabled`
-1. `rythm.resource.refreshOnRender` -> `resource.refresh`
-1. `rythm.logRenderTime` -> `log.time.render`
+1. `rythm.logRenderTime` -> `log.time.render.enabled`
+1. `rythm.resource.refreshOnRender` -> removed
 1. `rythm.resource.loader` -> `resource.loader.impl`
 1. `rythm.securityManager` -> `sandbox.security_manager.impl`
 1. `rythm.timeout` -> `sandbox.timeout`
