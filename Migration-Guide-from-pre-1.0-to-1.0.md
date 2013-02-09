@@ -6,6 +6,11 @@ This document what user should change in their program when migrating rythm engi
 
 ### API
 
+1. `registerJavaExtension(IJavaExtension extension)` -> `registerTranformer(Class<?> transformerClass)`. Check API for `com.greenlaw110.rythm.extension.Transformer`
+1. `registerTemplateClassEnhancer` -> replaced by `codegen.byte_code_enhancer.impl` configuration
+1. `registerGlobalImportProvider` -> replaced by `codegen.source_code_enhancer.impl` configuration
+1. `registerListener` -> removed as it's function are redundant to other classes
+
 ### Template
 
 All template should be able to use without change.
@@ -29,7 +34,7 @@ Individual items change:
 1. `rythm.cache.durationParser` -> `cache.duration_parser.impl`
 1. `rythm.cache.prodOnly` -> `cache.prod_only.enabled`
 1. `rythm.compactOutput` -> `codegen.compact.enabled`
-1. `rythm.implicitRenderArgProvider` -> `codegen.implicit_arg_provider.impl`
+1. `rythm.implicitRenderArgProvider` -> `codegen.source_code_enhancer.impl`
 1. `rythm.defLang` -> `default.template_lang.impl`
 1. `rythm.cache.defaultTTL` -> `default.cache_ttl`
 1. `rythm.mode` -> `engine.mode`
