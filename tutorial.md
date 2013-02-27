@@ -6,7 +6,7 @@ You need to setup your environment properly to follow this tutorial step by step
 
 1. Java, JRE or JDK 1.6+
 
-    ![java-version](/doc/img/tutorial/java-version.png)
+    ![java-version](img/tutorial/java-version.png)
     
     <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">
         <i class="icon-download">&nbsp;</i>
@@ -15,7 +15,7 @@ You need to setup your environment properly to follow this tutorial step by step
 
 1. Ant 1.7+
 
-    ![ant-version](/doc/img/tutorial/ant-version.png)
+    ![ant-version](img/tutorial/ant-version.png)
     
     <a href="http://ant.apache.org/">
         <i class="icon-download">&nbsp;</i>
