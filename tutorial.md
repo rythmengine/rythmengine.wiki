@@ -134,7 +134,7 @@ public class HelloWorld {
     
     <pre><code>import java.util.*;
 import com.greenlaw110.rythm.Rythm;
-
+    
 public class HelloWorld {
    public static void main(String[] args) {
        // use java.util.Properties store the configuration
@@ -157,7 +157,7 @@ public class HelloWorld {
     
      <pre><code>import java.util.*;
 import com.greenlaw110.rythm.Rythm;
-
+    
 public class HelloWorld {
     public static void main(String[] args) {
         // use java.util.Properties store the configuration
@@ -218,7 +218,7 @@ public class HelloWorld {
     
     <pre><code>import java.util.*;
 import com.greenlaw110.rythm.Rythm;
-
+    
 public class HelloWorld {
    public static void main(String[] args) {
        Map&lt;String, Object&gt; params = new HashMap&lt;String, Object&gt;(2);
