@@ -1,3 +1,3 @@
 Welcome to the Rythm wiki!
 
-[[Groovy and Rythm side by side]]
+Let's get start from [here](index).
