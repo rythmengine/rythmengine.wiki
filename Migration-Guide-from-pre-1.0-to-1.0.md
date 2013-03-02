@@ -53,7 +53,6 @@ Individual items change:
 1. `rythm.tmpDir` -> `home.tmp`
 1. `rythm.preCompiled.root` -> `home.precompiled`
 1. `rythm.logger.enabled` -> `log.enabled`
-1. new configuration item -> `log.factory.impl`
 1. `rythm.recordJavaSourceOnError` -> `log.source.java.enabled`
 1. `rythm.recordTemplateSourceOnError` -> `log.source.template.enabled`
 1. `rythm.recordJavaSourceOnRuntimeError` -> `log.source.java.enabled`
