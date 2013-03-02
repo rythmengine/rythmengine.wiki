@@ -9,7 +9,7 @@ This document what user should change in their program when migrating rythm engi
 1. `registerJavaExtension(IJavaExtension extension)` -> `registerTranformer(Class<?> transformerClass)`. Check API for `com.greenlaw110.rythm.extension.Transformer`
 1. `registerTemplateClassEnhancer` -> replaced by `codegen.byte_code_enhancer.impl` configuration
 1. `registerGlobalImportProvider` -> replaced by `codegen.source_code_enhancer.impl` configuration
-1. `registerListener` -> removed as it's function are redundant to other classes
+1. `registerListener` -> replaced by `render.listener.impl` configuration
 
 ### Template
 
@@ -63,6 +63,10 @@ Individual items change:
 1. `rythm.timeout` -> `sandbox.timeout`
 1. `rythm.pool.size` -> `sandbox.pool.size`
 1. `rythm.restrictedClasses` -> `sandbox.restricted_classes`
+
+New configuration:
+
+1. `render.listener.impl`: implementation of IRythmListener
 
 Removed configuration:
 
