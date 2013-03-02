@@ -40,7 +40,6 @@ Individual items change:
 1. `rythm.mode` -> `engine.mode`
 1. `rythm.classLoader.parent` -> `engine.class_loader.parent.impl`
 1. `rythm.classLoader.byteCodeHelper` -> `engine.class_loader.bytecode_helper.impl`
-1.  -> `engine.class_loader.hotswap_agent.impl`
 1. `rythm.loadPreCompiled` -> `engine.load_precompiled.enabled`
 1. `rythm.playHost` -> `engine.playframework.enabled`
 1. `rythm.noFileWrite` -> `engine.file_write.enabled` (value inversed)
