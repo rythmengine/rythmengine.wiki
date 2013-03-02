@@ -2,7 +2,7 @@ This document what user should change in their program when migrating rythm engi
 
 ### Terms
 
-1. JavaExtension now called Filter
+1. JavaExtension now called Transformer
 
 ### API
 
