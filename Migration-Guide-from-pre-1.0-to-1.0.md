@@ -59,7 +59,7 @@ Individual items change:
 1. `rythm.recordJavaSourceOnRuntimeError` -> `log.source.java.enabled`
 1. `rythm.recordTemplateSourceOnRuntimeError` -> `log.source.template.enabled`
 1. `rythm.logRenderTime` -> `log.time.render.enabled`
-1. `rythm.resource.refreshOnRender` -> removed
+1. `rythm.logger.factory` -> `log.factory.impl`
 1. `rythm.resource.loader` -> `resource.loader.impl`
 1. `rythm.securityManager` -> `sandbox.security_manager.impl`
 1. `rythm.timeout` -> `sandbox.timeout`
@@ -69,3 +69,4 @@ Individual items change:
 Removed configuration:
 
 1. `rythm.logSourceInfoOnRuntimeError`: source code will not be shown at prod mode. And only error relevant source code will be displayed in the error message
+1. `rythm.resource.refreshOnRender`: resource is refreshed when running in dev mode, no refresh on prod mode
