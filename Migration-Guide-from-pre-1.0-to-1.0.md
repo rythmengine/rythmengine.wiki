@@ -40,7 +40,7 @@ Individual items change:
 1. `rythm.mode` -> `engine.mode`
 1. `rythm.classLoader.parent` -> `engine.class_loader.parent.impl`
 1. `rythm.classLoader.byteCodeHelper` -> `engine.class_loader.bytecode_helper.impl`
-1. `rythm.classLoader.hotswapAgent` -> `engine.class_loader.hotswap_agent.impl`
+1.  -> `engine.class_loader.hotswap_agent.impl`
 1. `rythm.loadPreCompiled` -> `engine.load_precompiled.enabled`
 1. `rythm.playHost` -> `engine.playframework.enabled`
 1. `rythm.noFileWrite` -> `engine.file_write.enabled` (value inversed)
@@ -69,3 +69,4 @@ Removed configuration:
 
 1. `rythm.logSourceInfoOnRuntimeError`: source code will not be shown at prod mode. And only error relevant source code will be displayed in the error message
 1. `rythm.resource.refreshOnRender`: resource is refreshed when running in dev mode, no refresh on prod mode
+1. `rythm.classLoader.hotswapAgent`: hotswap agent is not very useful and is removed
