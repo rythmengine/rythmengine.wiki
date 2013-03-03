@@ -6,10 +6,12 @@ This document what user should change in their program when migrating rythm engi
 
 ### API
 
-1. `registerJavaExtension(IJavaExtension extension)` -> `registerTranformer(Class<?> transformerClass)`. Check API for `com.greenlaw110.rythm.extension.Transformer`
-1. `registerTemplateClassEnhancer` -> replaced by `codegen.byte_code_enhancer.impl` configuration
-1. `registerGlobalImportProvider` -> replaced by `codegen.source_code_enhancer.impl` configuration
-1. `registerListener` -> replaced by `render.listener.impl` configuration
+1. `RythmEngine.registerJavaExtension(IJavaExtension extension)` -> `registerTranformer(Class<?> transformerClass)`. Check API for `com.greenlaw110.rythm.extension.Transformer`
+1. `RythmEngine.registerTemplateClassEnhancer` -> replaced by `codegen.byte_code_enhancer.impl` configuration
+1. `RythmEngine.registerGlobalImportProvider` -> replaced by `codegen.source_code_enhancer.impl` configuration
+1. `RythmEngine.registerListener` -> replaced by `render.listener.impl` configuration
+1. `RythmEngine.noFileWrite` -> `RythmEngine.conf().disableFileWrite()`
+1. `ExtensionManager.registerUserDefinedParsers` -> 
 
 ### Template
 
