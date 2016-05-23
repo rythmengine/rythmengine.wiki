@@ -261,7 +261,3 @@ public class HelloWorld {
     1. If you need to show the special `@` sign in the template directly, double it.
     
     For the next step we are going to do something serious!
-
-### [bookstore]Duke's bookstore
-
-Duke's bookstore is coming soon. Stay tuned!
