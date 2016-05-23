@@ -33,9 +33,8 @@ OS name: "mac os x", version: "10.9.5", arch: "x86_64", family: "mac"`
 
 ### Hello world!
 
-The following Hello World example is from 2013 - it is somewhat outdated in the use of ant. You are invited to edit this page to update to maven.
-
 Before we heading to our journey, let's first get our feet wet and say "Hello world!" using Rythm.
+You'll find the files mentioned here at https://github.com/rythmengine/rythmengine/tree/master/samples/HelloWorld
 
 1. Create a project folder named "HelloWorld", and create a `src` folder under it:
 
@@ -45,7 +44,7 @@ Before we heading to our journey, let's first get our feet wet and say "Hello wo
 
     ![create-build-xml](img/tutorial/helloworld/create-build-xml.png)
     
-    And copy the content from [the github version](https://github.com/greenlaw110/Rythm/blob/1.0/samples/HelloWorld/build.xml) to your `build.xml` file
+    And copy the content from [the github version](https://github.com/rythmengine/rythmengine/tree/master/samples/HelloWorld) to your `build.xml` file
     
 3. Add a `build.properties` file to `HelloWorld` project:
 
@@ -58,7 +57,7 @@ lib=lib
 classes=classes
 
 # change this line to make it point to your rythm folder
-rythm.home=c:\\rythm-engine-1.0-b2-SNAPSHOT
+rythm.home=c:\\rythm-engine-1.1.5
 rythm.lib=${rythm.home}/lib</code></pre>
 
 1. Create the `HelloWorld.java` source file in the `src` folder: 
