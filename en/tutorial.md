@@ -17,7 +17,12 @@ Java HotSpot(TM) 64-Bit Server VM (build 24.51-b03, mixed mode)`
 
 2. Maven 2 or Maven 3
 
-    ![mvn-version](img/tutorial/mvn-version.png)
+   `Apache Maven 3.0.5 (r01de14724cdef164cd33c7c8c2fe155faf9602da; 2013-02-19 14:51:28+0100)
+Maven home: /opt/local/share/java/maven3
+Java version: 1.7.0_51, vendor: Oracle Corporation
+Java home: /Library/Java/JavaVirtualMachines/jdk1.7.0_51.jdk/Contents/Home/jre
+Default locale: de_DE, platform encoding: UTF-8
+OS name: "mac os x", version: "10.9.5", arch: "x86_64", family: "mac"`
     
     <a href="http://maven.apache.org/">
         <i class="icon-download">&nbsp;</i>
