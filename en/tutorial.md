@@ -4,7 +4,7 @@
 
 You need to setup your environment properly to follow this tutorial step by step. Please make you have the following software installed on your machine:
 
-1. Java, JRE or JDK 1.6+
+1. Java, JRE or JDK 1.7+
 
     ![java-version](img/tutorial/java-version.png)
     
