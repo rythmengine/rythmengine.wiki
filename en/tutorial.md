@@ -6,23 +6,16 @@ You need to setup your environment properly to follow this tutorial step by step
 
 1. Java, JRE or JDK 1.7+
 
-    ![java-version](img/tutorial/java-version.png)
+    `java version "1.7.0_51"
+Java(TM) SE Runtime Environment (build 1.7.0_51-b13)
+Java HotSpot(TM) 64-Bit Server VM (build 24.51-b03, mixed mode)`
     
     <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">
         <i class="icon-download">&nbsp;</i>
         <span>Get Java</span>
     </a>
 
-1. Ant 1.7+
-
-    ![ant-version](img/tutorial/ant-version.png)
-    
-    <a href="http://ant.apache.org/">
-        <i class="icon-download">&nbsp;</i>
-        <span>Get Ant</span>
-    </a>
-
-1. Maven 2 or Maven 3
+2. Maven 2 or Maven 3
 
     ![mvn-version](img/tutorial/mvn-version.png)
     
@@ -31,10 +24,7 @@ You need to setup your environment properly to follow this tutorial step by step
         <span>Get Maven</span>
     </a>
     
-1. Rythm. Please follow the [document guide](/doc/index#get) to download latest Rythm distribution package 
-and unzip to a local folder, e.g. `C:\`
-
-    ![extract-rythm](img/tutorial/extract-rythm-package.png)
+3. Rythm. Please follow the [howto build](https://github.com/rythmengine/rythmengine#how-to-build) section
 
 ### [hello] Hello world!
 
@@ -44,13 +34,13 @@ Before we heading to our journey, let's first get our feet wet and say "Hello wo
 
     ![create-project-folder](img/tutorial/helloworld/create-project-folder.png)
     
-1. Add an ant `build.xml` file to `HelloWorld` project:
+2. Add an ant `build.xml` file to `HelloWorld` project:
 
     ![create-build-xml](img/tutorial/helloworld/create-build-xml.png)
     
     And copy the content from [the github version](https://github.com/greenlaw110/Rythm/blob/1.0/samples/HelloWorld/build.xml) to your `build.xml` file
     
-1. Add a `build.properties` file to `HelloWorld` project:
+3. Add a `build.properties` file to `HelloWorld` project:
 
     ![create-build-properties](img/tutorial/helloworld/create-build-properties.png)
     
