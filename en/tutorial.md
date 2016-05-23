@@ -26,7 +26,9 @@ Java HotSpot(TM) 64-Bit Server VM (build 24.51-b03, mixed mode)`
     
 3. Rythm. Please follow the [howto build](https://github.com/rythmengine/rythmengine#how-to-build) section
 
-### [hello] Hello world!
+### Hello world!
+
+The following Hello World example is from 2013 - it is somewhat outdated in the use of ant. You are invited to edit this page to update to maven.
 
 Before we heading to our journey, let's first get our feet wet and say "Hello world!" using Rythm.
 
