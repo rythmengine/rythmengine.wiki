@@ -1,6 +1,6 @@
 # Tutorial
 
-### [evn]Setup your environment
+### Setup your environment
 
 You need to setup your environment properly to follow this tutorial step by step. Please make you have the following software installed on your machine:
 
